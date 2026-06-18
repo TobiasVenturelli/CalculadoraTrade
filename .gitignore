@@ -1,0 +1,11 @@
+# Cursor rules
+.cursor/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
